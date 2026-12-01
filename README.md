@@ -2,6 +2,8 @@
 
 **[Wersja polska (Polish repository)](https://github.com/zkijemnasmoka-rgb/darmowa-blokada-cold-turkey-screenzen)**
 
+> **Prefer video?** Watch the 3-minute step-by-step walkthrough on YouTube: **[How to Block Porn on PC & Mac for Free (Cold Turkey Blocker)](https://youtu.be/1ol9WNxu9eo)**
+
 A practical, zero-cost blueprint for building airtight technical friction across your computer and phone—without paying subscriptions or handing passwords to an accountability partner. Adapted from the practical appendix of ***Naked with a Stick Against the Dragon*** (*Mark Radecki*).
 
 ---
